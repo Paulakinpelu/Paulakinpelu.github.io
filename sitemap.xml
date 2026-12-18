@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://paulakinpelu.github.io/</loc></url>
-  <url><loc>https://paulakinpelu.github.io/publications/fraud-detection-explainable-ai.html</loc></url>
-  <url><loc>https://paulakinpelu.github.io/publications/nigeria-cultural-heritage-topic-modelling.html</loc></url>
-  <url><loc>https://paulakinpelu.github.io/papers/fraud-detection-explainable-ai.pdf</loc></url>
-  <url><loc>https://paulakinpelu.github.io/papers/nigeria-cultural-heritage-topic-modelling.pdf</loc></url>
+  <url><loc>https://paulakinpelu.github.io/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://paulakinpelu.github.io/publications/fraud-detection-explainable-ai.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://paulakinpelu.github.io/publications/nigeria-cultural-heritage-topic-modelling.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://paulakinpelu.github.io/publications/articles-02-04.html</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://paulakinpelu.github.io/publications/phishing-website-url-detection.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://paulakinpelu.github.io/publications/national-rail-data-analysis-forecasting.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://paulakinpelu.github.io/publications/face-detection-opencv.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://paulakinpelu.github.io/papers/fraud-detection-explainable-ai.pdf</loc><priority>0.7</priority></url>
+  <url><loc>https://paulakinpelu.github.io/papers/nigeria-cultural-heritage-topic-modelling.pdf</loc><priority>0.7</priority></url>
+  <url><loc>https://paulakinpelu.github.io/inec-election-monitor/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
 </urlset>

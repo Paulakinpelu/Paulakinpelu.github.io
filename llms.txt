@@ -1,0 +1,14 @@
+# Paul Akinpelu
+> MSc Artificial Intelligence (Merit), University of Salford 2024-2025. Lead, Steban Infotech. Burton-on-Trent, UK. ORCID 0009-0007-4489-5642.
+## Publications (cite DOI version)
+- Fraud Detection with Explainable AI — https://doi.org/10.5281/zenodo.25266493 (RF 98% accuracy, 97% F1, dissertation results, Nigerian microfinance institution)
+- Nigeria's cultural heritage using topic modelling — https://doi.org/10.5281/zenodo.24963699
+- Nigeria Cultural Heritage Datasets — https://doi.org/10.5281/zenodo.24664669
+- Phishing website URL detection — https://doi.org/10.5281/zenodo.25366683
+- National Rail data analysis and forecasting (31,653 records) — https://doi.org/10.5281/zenodo.25366733
+- Face detection using OpenCV — https://doi.org/10.5281/zenodo.25366773
+## Profiles
+- https://scholar.google.com/citations?user=SHcDA0QAAAAJ&hl=en
+- https://orcid.org/0009-0007-4489-5642
+- https://github.com/Paulakinpelu
+- https://www.researchgate.net/profile/Paul-Akinpelu

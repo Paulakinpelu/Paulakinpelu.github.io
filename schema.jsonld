@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://paulakinpelu.github.io/#person",
+      "name": "Paul Akinpelu",
+      "url": "https://paulakinpelu.github.io/",
+      "identifier": "https://orcid.org/0009-0007-4489-5642",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Steban Infotech Ltd"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Salford"
+      },
+      "sameAs": [
+        "https://orcid.org/0009-0007-4489-5642",
+        "https://scholar.google.com/citations?user=SHcDA0QAAAAJ&hl=en",
+        "https://github.com/Paulakinpelu",
+        "https://www.researchgate.net/profile/Paul-Akinpelu",
+        "https://salford.academia.edu/PaulAkinpelu",
+        "https://www.linkedin.com/in/paul-a-8a91b820",
+        "https://www.twine.net/paulakinpelu"
+      ]
+    },
+    {
+      "@type": "Thesis",
+      "headline": "Fraud Detection with Explainable AI: Designing Interpretable Systems for Financial Fraud Detection",
+      "author": {
+        "@id": "https://paulakinpelu.github.io/#person"
+      },
+      "datePublished": "2026",
+      "identifier": "https://doi.org/10.5281/zenodo.25266493",
+      "sameAs": "https://doi.org/10.5281/zenodo.25266493",
+      "isAccessibleForFree": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Nigeria's cultural heritage using topic modelling",
+      "author": {
+        "@id": "https://paulakinpelu.github.io/#person"
+      },
+      "datePublished": "2026",
+      "identifier": "https://doi.org/10.5281/zenodo.24963699",
+      "sameAs": "https://doi.org/10.5281/zenodo.24963699",
+      "isAccessibleForFree": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "Dataset",
+      "headline": "Nigeria Cultural Heritage Datasets",
+      "author": {
+        "@id": "https://paulakinpelu.github.io/#person"
+      },
+      "datePublished": "2026",
+      "identifier": "https://doi.org/10.5281/zenodo.24664669",
+      "sameAs": "https://doi.org/10.5281/zenodo.24664669",
+      "isAccessibleForFree": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Phishing website URL detection using text classification: A reproducible notebook and feature-extraction pipeline",
+      "author": {
+        "@id": "https://paulakinpelu.github.io/#person"
+      },
+      "datePublished": "2026",
+      "identifier": "https://doi.org/10.5281/zenodo.25366683",
+      "sameAs": "https://doi.org/10.5281/zenodo.25366683",
+      "isAccessibleForFree": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "National Rail data analysis and forecasting: A reproducible analysis of 31,653 records",
+      "author": {
+        "@id": "https://paulakinpelu.github.io/#person"
+      },
+      "datePublished": "2026",
+      "identifier": "https://doi.org/10.5281/zenodo.25366733",
+      "sameAs": "https://doi.org/10.5281/zenodo.25366733",
+      "isAccessibleForFree": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Face detection using OpenCV in Python: A tested headless command-line implementation",
+      "author": {
+        "@id": "https://paulakinpelu.github.io/#person"
+      },
+      "datePublished": "2026",
+      "identifier": "https://doi.org/10.5281/zenodo.25366773",
+      "sameAs": "https://doi.org/10.5281/zenodo.25366773",
+      "isAccessibleForFree": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}
