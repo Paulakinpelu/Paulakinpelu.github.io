@@ -1,0 +1,22 @@
+name: Fetch Scholar PDFs
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download PDFs beside landing pages
+        run: |
+          curl -fL -o publications/02-phishing-website-url-detection.pdf "https://zenodo.org/records/25366683/files/02-phishing-website-url-detection.pdf?download=1"
+          curl -fL -o publications/03-national-rail-data-analysis-forecasting.pdf "https://zenodo.org/records/25366733/files/03-national-rail-data-analysis-forecasting.pdf?download=1"
+          curl -fL -o publications/04-face-detection-opencv.pdf "https://zenodo.org/records/25366773/files/04-face-detection-opencv.pdf?download=1"
+          cp papers/fraud-detection-explainable-ai.pdf publications/fraud-detection-explainable-ai.pdf
+          cp papers/nigeria-cultural-heritage-topic-modelling.pdf publications/nigeria-cultural-heritage-topic-modelling.pdf
+          ls -l publications/*.pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publications/*.pdf
+          git diff --cached --quiet || git commit -m "Add Scholar PDFs beside landing pages"
+          git push
