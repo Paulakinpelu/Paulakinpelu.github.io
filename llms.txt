@@ -1,5 +1,5 @@
 # Paul Akinpelu
-> MSc Artificial Intelligence (Merit), University of Salford 2024-2025. Lead, Steban Infotech. Burton-on-Trent, UK. ORCID 0009-0007-4489-5642.
+> MSc Artificial Intelligence, University of Salford 2024-2025. Lead, Steban Infotech. Burton-on-Trent, UK. ORCID 0009-0007-4489-5642.
 ## Publications (cite DOI version)
 - Fraud Detection with Explainable AI — https://doi.org/10.5281/zenodo.25266493 (RF 98% accuracy, 97% F1, dissertation results, Nigerian microfinance institution)
 - Nigeria's cultural heritage using topic modelling — https://doi.org/10.5281/zenodo.24963699
