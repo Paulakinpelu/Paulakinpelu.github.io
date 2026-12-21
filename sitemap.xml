@@ -1,10 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://paulakinpelu.github.io/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://paulakinpelu.github.io/publications.html</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://paulakinpelu.github.io/AI_fairness/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://paulakinpelu.github.io/recommender-systems-ecommerce/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://paulakinpelu.github.io/inec-election-monitor/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://paulakinpelu.github.io/africa-cultural-heritage-explorer/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://paulakinpelu.github.io/africa-cultural-heritage-explorer/sculpture.html</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq></url>
+<url><loc>https://paulakinpelu.github.io/</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/building-trust-in-nigerias-elections.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/fraud-detection-explainable-ml.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/nigeria-cultural-heritage-topic-modelling.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/phishing-website-detection.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/national-rail-data-analysis.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/face-detection-opencv.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/nigeria-cultural-heritage-datasets.html</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/building-trust-in-nigerias-elections.pdf</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/fraud-detection-explainable-ml.pdf</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/nigeria-cultural-heritage-topic-modelling.pdf</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/phishing-website-detection.pdf</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/national-rail-data-analysis.pdf</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/publications/face-detection-opencv.pdf</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/AI_fairness/</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/recommender-systems-ecommerce/</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/inec-election-monitor/</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/africa-cultural-heritage-explorer/</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://paulakinpelu.github.io/africa-cultural-heritage-explorer/sculpture.html</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
